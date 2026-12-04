@@ -1,0 +1,127 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Whiteford, Kelly L.": {
+      "orcid": "0000-0002-2627-1509"
+    },
+    "Baltzell, Lucas S.": {},
+    "Chiu, Matt": {
+      "orcid": "0000-0002-8186-7241"
+    },
+    "Cooper, John K.": {},
+    "Faucher, Stephanie": {},
+    "Goh, Pui Yii": {},
+    "Hagedorn, Anna": {},
+    "Irsik, Vanessa C.": {},
+    "Irvine, Audra": {},
+    "Lim, Sung-Joo": {},
+    "Mesik, Juraj": {
+      "orcid": "0000-0003-1271-4740"
+    },
+    "Mesquita, Bruno": {
+      "orcid": "0000-0002-8712-5249"
+    },
+    "Oakes, Breanna": {},
+    "Roverud, Elin": {},
+    "Schrlau, Amy E.": {},
+    "Van Hedger, Stephan C.": {
+      "orcid": "0000-0002-2448-9088"
+    },
+    "Bharadwaj, Hari M.": {
+      "orcid": "0000-0001-8685-9630"
+    },
+    "Johnsrude, Ingrid S.": {},
+    "Kidd Jr., Gerald": {},
+    "Luebke, Anne E.": {},
+    "Maddox, Ross K.": {},
+    "Marvin, Elizabeth W.": {
+      "orcid": "0000-0001-8910-8007"
+    },
+    "Perrachione, Tyler K.": {},
+    "Shinn-Cunningham, Barbara G.": {
+      "orcid": "0000-0002-5096-5914"
+    },
+    "Oxenham, Andrew J.": {
+      "orcid": "0000-0002-9365-1157"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22967621",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-025-62155-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001116",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001116",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7910/DVN/SKOWNK",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Musicianship EEG Dataset (BIDS version)",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "14.10 GB (298 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Frequency-following response (FFR) EEG recorded at a single Cz channel in response to a /da/ syllable from 296 participants across six sites in a large multi-site study of musical training. Participants were grouped as musicians, non-musicians, or neither, and the data accompany a study that tested whether musicianship is associated with early auditory neural sound encoding. This is a BIDS conversion of the original release, including participant, phenotype, and pre-computed FFR metric derivatives.",
+  "methods_description": "EEG was recorded at six sites (BU, CMU, PU, UMN, UR, UWO) using BioSemi ActiveTwo or Brain Products ActiChamp systems, with Etymotic insert earphones delivering a /da/ syllable at alternating polarities. The single Cz channel was referenced to linked ear electrodes, provided at 16.384 kHz, and stored as EDF.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency-following response"
+    },
+    {
+      "term": "musical training"
+    },
+    {
+      "term": "auditory brainstem"
+    },
+    {
+      "term": "musicians"
+    },
+    {
+      "term": "speech encoding"
+    }
+  ],
+  "source_hash": "833317521a63547f969e7b5d4c4b51fef31b6367c32b3b0b9d129416dd63778d"
+}
