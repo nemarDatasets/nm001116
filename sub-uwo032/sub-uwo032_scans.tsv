@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo032_task-da_run-01_eeg.edf	n/a	da_s32_uwo.bdf	1-2	da_s32_uwo.bdf: Some jaw clenching issues during block 1 | [conversion] Converter dropped 1 duplicate Latency entry (indices 1866; each 2 samples after a real trigger) -> 3000 + 3000 events

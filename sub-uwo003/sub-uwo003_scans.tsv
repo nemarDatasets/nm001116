@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo003_task-da_run-01_eeg.edf	n/a	da_s3_uwo.bdf	1-2	da_s3_uwo.bdf: 2 extra triggers occurred (1 during block 1 and 1 during block 2). They each occurred a few ms after a stimulus related trigger. Removed, referenced, Saved data to .mat file using format specified in 'clean_da_UWO' script

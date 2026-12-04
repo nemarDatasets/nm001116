@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-ur077_task-da_run-01_eeg.edf	n/a	da_s77_UR_b1.eeg; da_s77_UR_b2.eeg	1; 2	da_s77_UR_b1.eeg: On EEG computer, 'StorageVision: 4 samples missing (device errors = 11)' poped up | da_s77_UR_b2.eeg: On EEG computer, 'StorageVision: 5 samples missing (device errors = 23)' poped up

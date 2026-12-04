@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu023_task-da_run-01_eeg.edf	n/a	da_s23_cmu_b1.bdf; da_s23_cmu_b2.bdf	b1,b2	da_s23_cmu_b1.bdf, da_s23_cmu_b2.bdf: Channel 30 >25 mV.

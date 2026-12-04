@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn079_task-da_run-01_eeg.edf	n/a	da_s79_umn_b1; da_s79_umn_b2	1; 2	da_s79_umn_b1, da_s79_umn_b2: Participant has a little bit of sweat artifact

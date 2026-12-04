@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-bu018_task-da_run-01_eeg.edf	n/a	da_s18_bu.bdf	1 & 2	da_s18_bu.bdf: Hardware issues in the initial run; new EEG session was conducted.

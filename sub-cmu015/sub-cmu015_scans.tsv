@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu015_task-da_run-01_eeg.edf	n/a	da_s15_cmu.bdf	both	da_s15_cmu.bdf: Channel 1 was >25 mv.

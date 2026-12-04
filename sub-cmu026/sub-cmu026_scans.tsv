@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu026_task-da_run-01_eeg.edf	n/a	da_s26_cmu_b1.bdf; da_s26_cmu_b2.bdf	b1, b2	da_s26_cmu_b1.bdf, da_s26_cmu_b2.bdf: Channel 24 at 25 mV, Channel 16 had acceptable offsets but showed AM noise.

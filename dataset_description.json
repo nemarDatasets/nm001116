@@ -1,0 +1,48 @@
+{
+  "Name": "Musicianship EEG Dataset (BIDS version)",
+  "BIDSVersion": "1.7.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Whiteford, Kelly L.",
+    "Baltzell, Lucas S.",
+    "Chiu, Matt",
+    "Cooper, John K.",
+    "Faucher, Stephanie",
+    "Goh, Pui Yii",
+    "Hagedorn, Anna",
+    "Irsik, Vanessa C.",
+    "Irvine, Audra",
+    "Lim, Sung-Joo",
+    "Mesik, Juraj",
+    "Mesquita, Bruno",
+    "Oakes, Breanna",
+    "Roverud, Elin",
+    "Schrlau, Amy E.",
+    "Van Hedger, Stephan C.",
+    "Bharadwaj, Hari M.",
+    "Johnsrude, Ingrid S.",
+    "Kidd Jr., Gerald",
+    "Luebke, Anne E.",
+    "Maddox, Ross K.",
+    "Marvin, Elizabeth W.",
+    "Perrachione, Tyler K.",
+    "Shinn-Cunningham, Barbara G.",
+    "Oxenham, Andrew J."
+  ],
+  "HowToAcknowledge": "Please cite this BIDS dataset (Zenodo, doi:10.5281/zenodo.22967622), the original dataset (Harvard Dataverse, doi:10.7910/DVN/SKOWNK) and the paper: Whiteford, K.L., Baltzell, L.S., Chiu, M. et al. Large-scale multi-site study shows no association between musical training and early auditory neural sound encoding. Nat Commun 16, 7152 (2025). https://doi.org/10.1038/s41467-025-62155-5",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-025-62155-5",
+    "https://zenodo.org/doi/10.5281/zenodo.22967622"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.22967621",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.22967622"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All participants provided written informed consent and were given monetary compensation or course credit for their in-person participation. All study protocols were approved by the Institutional Review Board at the corresponding university site prior to any data collection: Boston University (4942E), Carnegie Mellon University (STUDY2018_00000367), Purdue University (1609018209), University of Minnesota (0605S85872 and 1306S37081), University of Rochester (STUDY00004020), and by the Nonmedical Research Ethics Board of the University of Western Ontario (NMREB 112604). The online screening was administered through Qualtrics, with each site completing recruitment and online data collection under the purview of its own Institutional Review Board. (PMC12334757, Ethics statement)"
+  ]
+}

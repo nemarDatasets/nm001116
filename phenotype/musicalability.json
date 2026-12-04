@@ -1,0 +1,15 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "dp": {
+        "Description": "Melody-discrimination score named 'dp' in the source table musicalAbility(n=296).xls (presumably d-prime). n/a for ur045 and ur058, who reported audio problems on the melody task and were excluded from analyses using it (paper, Supplementary Text 3)."
+    },
+    "yrs_formal_training": {
+        "Description": "Years of formal musical training (group or private lessons, excluding standard elementary school activities)",
+        "Units": "years"
+    },
+    "MeasurementToolMetadata": {
+        "Description": "Pre-computed values from the source Excel table musicalAbility(n=296).xls (Kelly L Whiteford, April 2025)"
+    }
+}

@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn082_task-da_run-01_eeg.edf	n/a	da_s82_umn_b1.bdf; da_s82_umn_b2.bdf	1; 2	da_s82_umn_b1.bdf, da_s82_umn_b2.bdf: Electrode offsets for about half of the elctrode is ~25. Fixed it before the start of each block but it comes back up midway trials

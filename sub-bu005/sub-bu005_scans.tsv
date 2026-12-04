@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-bu005_task-da_run-01_eeg.edf	n/a	da_s5_bu.bdf	1 & 2	da_s5_bu.bdf: Recording failed in block 2 (at trial# ~2800). We restarted block 2 again. The raw and preproc data are the merged & recovered data of the original block 1 and re-run of b2.

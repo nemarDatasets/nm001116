@@ -1,0 +1,36 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "site": {
+        "Description": "Data-collection site",
+        "Levels": {
+            "BU": "Boston University",
+            "CMU": "Carnegie Mellon University",
+            "PU": "Purdue University",
+            "UMN": "University of Minnesota",
+            "UR": "University of Rochester",
+            "UWO": "Western University (UWO)"
+        }
+    },
+    "group": {
+        "Description": "Musicianship group used for recruitment",
+        "Levels": {
+            "Mus": "Musician: started a first instrument or voice by age 7, at least 10 years of formal musical training, and currently plays an instrument (including voice)",
+            "NMus": "Non-musician: no more than 2 years of any musical training and no ongoing music performance activity",
+            "Var": "Varying amounts of formal musical training (neither group above)"
+        }
+    },
+    "age": {
+        "Description": "Age at time of testing",
+        "Units": "years"
+    },
+    "gender": {
+        "Description": "Self-identified gender (source table `Gender`: 1 = female, 2 = male, blank = did not identify as male or female)",
+        "Levels": {
+            "female": "Female",
+            "male": "Male",
+            "non-binary": "Did not identify as male or female"
+        }
+    }
+}

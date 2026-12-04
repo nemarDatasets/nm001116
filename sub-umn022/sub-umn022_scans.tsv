@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn022_task-da_run-01_eeg.edf	n/a	da_s22_umn_b1.bdf; da_s22_umn_b2.bdf	1; 2	da_s22_umn_b2.bdf: A12 needed more gel after this block since electrode offset exceeded 30 mV.

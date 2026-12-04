@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn060_task-da_run-01_eeg.edf	n/a	da_s60_umn_b1.bdf; da_s60_umn_b2.bdf	1; 2	da_s60_umn_b2.bdf: Data acquisition error in bioSemi. This block was rerun with the same file name; there were no issues with this block.

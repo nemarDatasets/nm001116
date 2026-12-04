@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-ur055_task-da_run-01_eeg.edf	n/a	da_s55_ur_b1.eeg; da_s55_ur_b2.eeg	1; 2	n/a

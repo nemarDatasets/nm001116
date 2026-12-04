@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu003_task-da_run-01_eeg.edf	n/a	da_s3_cmu.bdf	both	da_s3_cmu.bdf: Channels 1 and 30 were both noisy (>30 mv) and could not be reduced in impedence. 2999 of trigger #65282, 2998 of trigger #65284 (user error).

@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo061_task-da_run-01_eeg.edf	n/a	da_s61_uwo.bdf	1-2	da_s61_uwo.bdf: fp1 electrode is malfunctioning and has been left disconnected from the EEG cap as per discussed with Kelly. We collected a first da block before the two submited in this file, but the data were considerably and visually noisy.

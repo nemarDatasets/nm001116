@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn002_task-da_run-01_eeg.edf	n/a	da_s2_umn_b1.bdf; da_s2_umn_b2.bdf	1; 2	da_s2_umn_b2.bdf: Experimenter noticed during the middle of second block that data was not saving (likely due to experimenter error). The experiment was then stopped, and the second block was started over again. All 3000 trials are in this block.

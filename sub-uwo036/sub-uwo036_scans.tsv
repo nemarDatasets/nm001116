@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo036_task-da_run-01_eeg.edf	n/a	da_s36_uwo.bdf	1-2	da_s36_uwo.bdf: accidently recorded a few trials of block 1 Mi3 at the end of file. I removed these trials from the 'data.Latency' variable so they would not be analyzed here. Restarted MI3 in a new file so no trials are missing

@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo054_task-da_run-01_eeg.edf	n/a	da_s54_uwo.bdf	1-2	da_s54_uwo.bdf: some issues with drifting of EXG2 during block 2

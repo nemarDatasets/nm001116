@@ -1,0 +1,24 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "f0": {
+        "Description": "FFR fundamental-frequency (F0) measure, source column `F0`. Pre-computed value from the source table (Kelly L Whiteford, April 2025); units not documented there."
+    },
+    "upper_harmonics": {
+        "Description": "FFR upper-harmonics measure, source column `UpperHarmonics`. Pre-computed value from the source table (Kelly L Whiteford, April 2025); units not documented there."
+    },
+    "stim2resp_z": {
+        "Description": "Stimulus-to-response correlation (z), source column `stim2resp_z`. Pre-computed value from the source table (Kelly L Whiteford, April 2025); units not documented there."
+    },
+    "stim2resp_z_adjusted": {
+        "Description": "Adjusted stimulus-to-response correlation (z), source column `stim2resp_z_adjusted`. Pre-computed value from the source table (Kelly L Whiteford, April 2025); units not documented there."
+    },
+    "in_daX_analysis": {
+        "Description": "1 if the participant is in the 243-subject 'daX' tables, 0 if only in the 296-subject tables. What the daX subset represents is not documented (TODO: confirm with the authors).",
+        "Levels": {
+            "1": "In the daX (n=243) tables",
+            "0": "Only in the full (n=296) tables"
+        }
+    }
+}

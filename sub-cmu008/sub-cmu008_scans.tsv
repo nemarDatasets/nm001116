@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu008_task-da_run-01_eeg.edf	n/a	da_s8_cmu.bdf	both	da_s8_cmu.bdf: 2995 of trigger #65282, 2997 of trigger #65284 (user error).

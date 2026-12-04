@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn077_task-da_run-01_eeg.edf	n/a	da_s77_umn_b1.bdf; da_s77_umn_b2.bdf	1; 2	da_s77_umn_b1.bdf, da_s77_umn_b2.bdf: A9 has electrode offset > 30. Adding more gel did not help.

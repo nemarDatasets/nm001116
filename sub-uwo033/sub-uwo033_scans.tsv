@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo033_task-da_run-01_eeg.edf	n/a	da_s33_uwo.bdf	1-2	da_s33_uwo.bdf: had issues with some frontal electrodes and ref electrodes at the end of block 1 | [conversion] Converter dropped 1 duplicate Latency entry (indices 5539; each 2 samples after a real trigger) -> 3000 + 3000 events

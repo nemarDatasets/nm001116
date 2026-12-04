@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu013_task-da_run-01_eeg.edf	n/a	da_s13_cmu.bdf	both	da_s13_cmu.bdf: Clipping in some trials and some large fluctuations in all channels, channel 24 might have additional artifacts

@@ -1,0 +1,22 @@
+{
+    "TaskName": "da",
+    "Manufacturer": "BioSemi",
+    "PowerLineFrequency": 60,
+    "SamplingFrequency": 16384.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 1530.9999389648438,
+    "RecordingType": "continuous",
+    "EEGReference": "Average of the left (EXG1) and right (EXG2) ear electrodes (linked ears)",
+    "EEGGround": "DRL",
+    "EEGPlacementScheme": "n/a",
+    "EEGChannelCount": 1,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "ActiveTwo",
+    "InstitutionName": "Carnegie Mellon University",
+    "SubjectArtefactDescription": "da_s25_cmu_b1.bdf, da_s25_cmu_b2.bdf: Channel 13 at around 25 mV.",
+    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with RME Fireface UCX through Etymotic ER2 earphones (stimulus presentation sampling rate 44100 Hz)."
+}

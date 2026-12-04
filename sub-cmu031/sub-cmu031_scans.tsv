@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu031_task-da_run-01_eeg.edf	n/a	da_s29_cmu_b1.bdf	b1, b2	da_s29_cmu_b1.bdf: Channels 1 and 29 were <25 mV for b1, lowered to 20 mV for subsequent trials

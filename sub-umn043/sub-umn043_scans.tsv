@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn043_task-da_run-01_eeg.edf	n/a	da_s43_umn_b1.bdf; da_s43_umn_b2.bdf	1; 2	da_s43_umn_b1.bdf: Technical issues with the EEG system. All EEG tasks were ran on a separate third session after the technical issues were resolved.

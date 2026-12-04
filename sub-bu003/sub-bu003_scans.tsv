@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-bu003_task-da_run-01_eeg.edf	n/a	da_s3_bu.bdf	1 & 2	da_s3_bu.bdf: No issues on EEG session itself. S3 EEG was run on the 3rd session due to the system issues.

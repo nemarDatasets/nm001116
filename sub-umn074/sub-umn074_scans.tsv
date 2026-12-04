@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn074_task-da_run-01_eeg.edf	n/a	da_s74_umn_b1.bdf; da_s74_umn_b2.bdf	1; 2	log row without a recording: Had issues with CMS/DRL and could not get a clean signal. There may have been dried gel in the cap, as using a different CMS/DRL did not help. Subject rescheduled to come back another day.

@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-cmu021_task-da_run-01_eeg.edf	n/a	da_s21_cmu_b1.bdf; da_s21_cmu_b2.bdf	b1, b2	n/a

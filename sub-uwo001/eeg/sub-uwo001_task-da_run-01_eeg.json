@@ -1,0 +1,22 @@
+{
+    "TaskName": "da",
+    "Manufacturer": "BioSemi",
+    "PowerLineFrequency": 60,
+    "SamplingFrequency": 16384.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 1574.9999389648438,
+    "RecordingType": "continuous",
+    "EEGReference": "Average of the left (EXG1) and right (EXG2) ear electrodes (linked ears)",
+    "EEGGround": "DRL",
+    "EEGPlacementScheme": "based on the extended 10/20 system",
+    "EEGChannelCount": 1,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "ActiveTwo",
+    "InstitutionName": "Western University (UWO)",
+    "SubjectArtefactDescription": "n/a",
+    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with RME Fireface 400 through Etymotic ER2 earphones (stimulus presentation sampling rate 48000 Hz)."
+}

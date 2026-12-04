@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo008_task-da_run-01_eeg.edf	n/a	da_s8_uwo.bdf	1-2	da_s8_uwo.bdf: trigger missing from first block of da (not sure what happened; looks like StimTracker did not tag a /da/). Trigger total 5999 (2999 in block one, and 3000 in block 2). Edited Matlab log file to remove the polarity details for the 'trial' that does not have a trigger in BDF. Referenced and saved data to .mat file using format specified in 'clean_da_UWO' script; klw discovered only 49% usable trials for s8; rerun as s8_v2

@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn059_task-da_run-01_eeg.edf	n/a	da_s59_umn_b1.bdf; da_s59_umn_b2.bdf	1; 2	da_s59_umn_b1.bdf: A11 is bad electrode; started near the beginning of block 1. More gel added to A11 before block 2, which fixed the issue.

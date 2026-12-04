@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-bu043_task-da_run-01_eeg.edf	n/a	da_s43_bu.bdf	1 & 2	da_s43_bu.bdf: Biosemi crashed two times in the middle; new EEG session (i.e., the uploaded data) was run

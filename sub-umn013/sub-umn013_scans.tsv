@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn013_task-da_run-01_eeg.edf	n/a	da_s13_umn_b1.bdf; da_s13_umn_b2.bdf	1; 2	da_s13_umn_b1.bdf, da_s13_umn_b2.bdf: A6 was periodic even after multiple gelings.

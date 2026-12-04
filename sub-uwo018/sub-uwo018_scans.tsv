@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo018_task-da_run-01_eeg.edf	n/a	da_s18_uwo.bdf	1-2	[conversion] Converter dropped 3 duplicate Latency entries (indices 2000, 2785, 5569; each 2 samples after a real trigger) -> 3000 + 3000 events

@@ -1,0 +1,11 @@
+{
+    "source_raw_file": {
+        "Description": "Original raw recording file(s) named in the site EEG log (not part of this dataset)"
+    },
+    "blocks": {
+        "Description": "Recording block(s) listed in the site EEG log"
+    },
+    "notes": {
+        "Description": "Verbatim note(s) from the site EEG log; n/a = none, or no log for this site"
+    }
+}

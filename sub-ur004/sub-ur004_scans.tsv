@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-ur004_task-da_run-01_eeg.edf	n/a	da_s4_ur_b1.eeg; da_s4_ur_b2.eeg	1; 2	da_s4_ur_b1.eeg, da_s4_ur_b2.eeg: A1 impedance was high and yielded a noisy signal.

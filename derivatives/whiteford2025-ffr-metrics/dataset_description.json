@@ -1,0 +1,16 @@
+{
+    "Name": "Pre-computed FFR metrics from the Musicianship EEG Dataset analysis tables",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "GeneratedBy": [
+        {
+            "Name": "Whiteford et al. 2025 analysis tables (Excel)",
+            "Description": "Values copied from sourcedata/ExcelDataForAnalyses; the code that produced them is not part of this dataset."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "doi:10.7910/DVN/SKOWNK"
+        }
+    ]
+}

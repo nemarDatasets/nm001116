@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn055_task-da_run-01_eeg.edf	n/a	da_s55_umn_b1.bdf; da_s55_umn_b2.bdf; da_s55_v2_umn_b1.bdf; da_s55_v2_umn_b2.bdf	1; 2	da_s55_umn_b2.bdf: No issues, but noticed after the subject finished that there were many spurious triggers in this block. Subject will need to be rerun. | da_s55_v2_umn_b1.bdf, da_s55_v2_umn_b2.bdf: No issues; use v2 data in analysis.

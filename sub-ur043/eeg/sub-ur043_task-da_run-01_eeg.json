@@ -1,0 +1,22 @@
+{
+    "TaskName": "da",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": 60,
+    "SamplingFrequency": 16384.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 1549.9999389648438,
+    "RecordingType": "continuous",
+    "EEGReference": "Cz referenced to the left and right auricular electrodes (recorded as two channels at 25 kHz); the supplied single-channel Cz signal at 16.384 kHz is presumably their average, i.e. a linked-ears reference (the authors' combining/resampling is not documented)",
+    "EEGGround": "forehead",
+    "EEGPlacementScheme": "based on the extended 10/20 system",
+    "EEGChannelCount": 1,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "ActiChamp with EP-Preamps",
+    "InstitutionName": "University of Rochester",
+    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with RME Babyface Pro through Etymotic ER2 earphones (stimulus presentation sampling rate 48000 Hz).",
+    "SubjectArtefactDescription": "n/a"
+}

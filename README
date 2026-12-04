@@ -1,0 +1,64 @@
+# Musicianship EEG Dataset (BIDS version)
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Musicianship EEG Dataset (BIDS version). This deposit contains 296 participant(s); 296 EEG recording(s); task(s): da. Source record: https://zenodo.org/doi/10.5281/zenodo.22967622.
+Frequency-following response (FFR) EEG to a /da/ syllable from a large multi-site study of musical training.
+This BIDS version: Zenodo, doi:10.5281/zenodo.22967622.
+Original data: Whiteford et al. (2025), Harvard Dataverse, doi:10.7910/DVN/SKOWNK.
+Paper: Whiteford, K.L., Baltzell, L.S., Chiu, M. et al. Large-scale multi-site study shows no association between musical training and early auditory neural sound encoding. Nat Commun 16, 7152 (2025). https://doi.org/10.1038/s41467-025-62155-5
+
+## What is in this dataset
+- One recording per participant (task `da`, run 01, one session), converted from the authors' processed `.mat`
+  exports. Each file holds the single Cz channel (`A32` at BU, CMU, PU and UMN; `Cz` at UWO and UR) at 16.384 kHz,
+  referenced to the ear electrodes (linked ears), stored as EDF (microvolts).
+- `events.tsv`: `da_pol-1` / `da_pol-2` = the two stimulus polarities (lower / higher trigger code; which is
+  rarefaction vs condensation is NOT confirmed), `marker` = other trigger codes. Onsets include the site's fixed
+  trigger-to-sound delay. Trigger codes differ by site.
+- `participants.tsv`: site, musicianship group (Mus / NMus / Var), age, gender.
+- `phenotype/musicalability.tsv`: musical-ability score and years of formal training.
+- `derivatives/whiteford2025-ffr-metrics/`: pre-computed FFR metrics copied from the authors' analysis tables.
+- Per-recording notes from the site EEG logs are in `sub-*/sub-*_scans.tsv` and `eeg.json`.
+
+**Only the `da` task is included.** The study also recorded a second EEG task, linguistic pitch (the Mandarin word
+/mi3/, "rice", 4800 passive presentations at alternating polarities in two blocks of 2400). It is not part of this
+version and may be added in a later one.
+
+Converted so far: 296 participants (BU 38, CMU 33, PU 26, UMN 89, UR 63, UWO 47).
+
+Each site aimed to recruit 60 participants (15 musicians, 15 non-musicians, 30 in neither group) spread evenly
+across age; the achieved numbers deviate because of practical constraints including COVID-19.
+
+## Sites and equipment (paper Table 3)
+| Site | Institution | EEG system | Earphones | Stimulus delivery | Stimulus Fs |
+|---|---|---|---|---|---|
+| BU | Boston University | BioSemi ActiveTwo | Etymotic ER3C | RME Fireface UCX | 44.1 kHz |
+| CMU | Carnegie Mellon University | BioSemi ActiveTwo | Etymotic ER2 | RME Fireface UCX | 44.1 kHz |
+| PU | Purdue University | BioSemi ActiveTwo | Etymotic ER2 | TDT S3 (RZ6) | 24.414 kHz |
+| UMN | University of Minnesota | BioSemi ActiveTwo | Etymotic ER1 | TDT S3 (RP2) | 24.414 kHz |
+| UR | University of Rochester | Brain Products ActiChamp with EP-Preamps | Etymotic ER2 | RME Babyface Pro | 48 kHz |
+| UWO | Western University (UWO) | BioSemi ActiveTwo | Etymotic ER2 | RME Fireface 400 | 48 kHz |
+
+University of Rochester recorded 2 channels (Cz-left auricular, Cz-right auricular) at 25 kHz with a forehead
+ground. The supplied processed UR data is a single Cz channel at 16.384 kHz, like the other sites (the authors'
+combining and resampling is not documented).
+
+## License
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0)
+
+## Conversion
+Made with MNE-BIDS (Appelhoff et al., 2019, doi:10.21105/joss.01896); EEG-BIDS: Pernet et al. (2019),
+doi:10.1038/s41597-019-0104-8. Conversion scripts and notes are kept with the source project.
+
+## Citation and contact
+
+Whiteford, Kelly L., Baltzell, Lucas S., Chiu, Matt, Cooper, John K., Faucher, Stephanie, Goh, Pui Yii, Hagedorn, Anna, Irsik, Vanessa C., Irvine, Audra, Lim, Sung-Joo, Mesik, Juraj, Mesquita, Bruno, Oakes, Breanna, Roverud, Elin, Schrlau, Amy E., Van Hedger, Stephan C., Bharadwaj, Hari M., Johnsrude, Ingrid S., Kidd Jr., Gerald, Luebke, Anne E., Maddox, Ross K., Marvin, Elizabeth W., Perrachione, Tyler K., Shinn-Cunningham, Barbara G., Oxenham, Andrew J.. "Musicianship EEG Dataset (BIDS version)". https://zenodo.org/doi/10.5281/zenodo.22967622. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: All participants provided written informed consent and were given monetary compensation or course credit for their in-person participation. All study protocols were approved by the Institutional Review Board at the corresponding university site prior to any data collection: Boston University (4942E), Carnegie Mellon University (STUDY2018_00000367), Purdue University (1609018209), University of Minnesota (0605S85872 and 1306S37081), University of Rochester (STUDY00004020), and by the Nonmedical Research Ethics Board of the University of Western Ontario (NMREB 112604). The online screening was administered through Qualtrics, with each site completing recruitment and online data collection under the purview of its own Institutional Review Board. (PMC12334757, Ethics statement).
+
+## At a glance
+
+- 296 participant(s); 296 EEG recording(s); task(s): da; device (sidecar): BioSemi ActiveTwo; sampling 16384.0 Hz (conversion is signal-identical; details in Conversion above).

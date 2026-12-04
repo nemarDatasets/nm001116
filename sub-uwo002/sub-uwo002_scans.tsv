@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-uwo002_task-da_run-01_eeg.edf	n/a	da_s2_uwo.bdf	1-2	da_s2_uwo.bdf: Trigger channel error occurred at the end of block 2; had to adjust trigger channel using Matlab/Fieldtrip to extract triggers; Last two triggers were cut off ( due to trigger channel error; total triggers = 5998); referenced and saved data to .mat file using format specified in 'clean_da_UWO' script

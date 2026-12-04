@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn061_task-da_run-01_eeg.edf	n/a	da_s61_umn_b1.bdf; da_s61_umn_b2.bdf	1; 2	da_s61_umn_b1.bdf: A30 offset greater than 30 uV. Extra gel put into A4, A30 after end of session.

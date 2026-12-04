@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	reference
+Cz	EEG	V	0.0	8192.0	ElectroEncephaloGram	16384.0	good	n/a	average(EXG1,EXG2)

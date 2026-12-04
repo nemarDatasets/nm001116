@@ -1,0 +1,2 @@
+filename	acq_time	source_raw_file	blocks	notes
+eeg/sub-umn008_task-da_run-01_eeg.edf	n/a	da_s8_umn_b1.bdf; da_s8_umn_b2.bdf; da_s8_v2_umn_b1.bdf; da_8_v2_umn_b2.bdf	1; 2	da_s8_umn_b1.bdf: Cz is a bad channel; need to rerun this experiment. | da_s8_umn_b2.bdf: Cz is a bad channel; need to rerun this experiment | da_8_v2_umn_b2.bdf: No issues but data looked somewhat noisy at most electrodes. Subject was reminded to remain still after this block finished.
