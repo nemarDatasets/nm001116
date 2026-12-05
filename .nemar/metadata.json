@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Musicianship EEG Dataset (BIDS version)",
+  "description": "A BIDS-formatted EEG dataset of frequency-following responses (FFR) to a /da/ syllable, recorded from 296 participants at six sites in a large multi-site study of musical training and early auditory neural sound encoding. Participants were grouped as musicians, non-musicians, or neither, and each recording is a single Cz channel sampled at 16.384 kHz with linked-ear reference. The deposit also includes participant phenotype data on musical ability and pre-computed FFR metrics.",
+  "methods_description": "FFRs to a /da/ syllable were recorded at six sites (BU, CMU, PU, UMN, UR, UWO) using BioSemi ActiveTwo or Brain Products ActiChamp EEG systems. Stimuli were presented through Etymotic insert earphones at alternating polarities. Processed single-channel Cz data (16.384 kHz, referenced to linked ears) were converted to BIDS with MNE-BIDS and stored as EDF.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Whiteford, Kelly L.": {
       "orcid": "0000-0002-2627-1509"
@@ -46,6 +51,28 @@
       "orcid": "0000-0002-9365-1157"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency-following response"
+    },
+    {
+      "term": "musical training"
+    },
+    {
+      "term": "auditory brainstem"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "multi-site study"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22967621",
@@ -83,14 +110,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Musicianship EEG Dataset (BIDS version)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "14.10 GB (298 files)"
   ],
@@ -101,27 +125,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Frequency-following response (FFR) EEG recorded at a single Cz channel in response to a /da/ syllable from 296 participants across six sites in a large multi-site study of musical training. Participants were grouped as musicians, non-musicians, or neither, and the data accompany a study that tested whether musicianship is associated with early auditory neural sound encoding. This is a BIDS conversion of the original release, including participant, phenotype, and pre-computed FFR metric derivatives.",
-  "methods_description": "EEG was recorded at six sites (BU, CMU, PU, UMN, UR, UWO) using BioSemi ActiveTwo or Brain Products ActiChamp systems, with Etymotic insert earphones delivering a /da/ syllable at alternating polarities. The single Cz channel was referenced to linked ear electrodes, provided at 16.384 kHz, and stored as EDF.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "frequency-following response"
-    },
-    {
-      "term": "musical training"
-    },
-    {
-      "term": "auditory brainstem"
-    },
-    {
-      "term": "musicians"
-    },
-    {
-      "term": "speech encoding"
-    }
-  ],
-  "source_hash": "833317521a63547f969e7b5d4c4b51fef31b6367c32b3b0b9d129416dd63778d"
+  "source_hash": "f580be7a83d2b1560e20e6621ab89f815ddf819daa2d1044053d1aa92c6a6eea"
 }
