@@ -62,3 +62,7 @@ Whiteford, Kelly L., Baltzell, Lucas S., Chiu, Matt, Cooper, John K., Faucher, S
 ## At a glance
 
 - 296 participant(s); 296 EEG recording(s); task(s): da; device (sidecar): BioSemi ActiveTwo; sampling 16384.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Events
+The `*_events.tsv` files hold the event markers and scored annotations of the recordings. The `*_events.json` files document the columns and the event codes. Every code meaning is taken from the upstream record, paper or files listed in `code/events_code_table.json`, which quotes the sentence or file each meaning comes from; a code whose meaning the upstream material does not state is kept as recorded and described as "not documented upstream".
+<!-- enrich_events -->
