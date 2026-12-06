@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Musicianship EEG Dataset (BIDS version)",
-  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites during passive listening to the speech syllable /da/ in multi-talker babble. The dataset supports a large-scale comparison of musicians and non-musicians and includes participant, phenotype, musical ability and pre-computed FFR metric data. It is a BIDS-formatted derivative of the authors' exported recordings.",
-  "methods_description": "Participants passively listened to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level, delivered through insert earphones while watching a silent video. There were 6000 presentations in two blocks of 3000. EEG was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems. Cz was exported with an ear-electrode reference and stored at 16384 Hz.",
+  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites while they passively listened to the speech syllable /da/ in multi-talker babble. Participants include musicians, non-musicians, and people with varying amounts of formal musical training. The data were used to test whether musical training is associated with early auditory neural sound encoding. This BIDS derivative contains the authors' ear-referenced Cz exports with participant, phenotype, and per-recording metadata.",
+  "methods_description": "Participants listened passively to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level. The sounds were delivered through insert earphones while participants watched a silent video. Each participant heard 6000 presentations in two blocks of 3000, with two stimulus polarities. EEG was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems. The Cz channel was referenced to the ear electrodes and stored as EDF at 16384 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -71,6 +71,11 @@
       "term": "Music",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -125,5 +130,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "ef0e105ae53108b80891ac0f811d8898576f072250fdaf2a6679796ba3ddd5dc"
+  "source_hash": "1cb66309cef82024b7853fefb5ad294bf0ff63aa3976bfc39f95175e63737037"
 }
