@@ -6,7 +6,7 @@ Single-channel (Cz) frequency-following response (FFR) EEG from 296 adults at si
 
 This is a copy of the upstream BIDS dataset, not an original conversion by NEMAR, and it is a derivative dataset: the signals are the study authors' exports of one ear-referenced channel (the University of Rochester signal was also resampled by the authors), not the amplifiers' original files. The upstream details are:
 
-- Upstream title: "Musicianship EEG Dataset (BIDS version)".
+- Upstream title: Musicianship EEG Dataset (BIDS version)
 - Upstream record: Zenodo, version 1.0, published 2026-09-25, DOI 10.5281/zenodo.22967622, https://zenodo.org/records/22967622 (the same DOI and version are in `SourceDatasets` of dataset_description.json).
 - Upstream description of the record: "This is the BIDS-formatted version of the Musicianship EEG Dataset (collected in 296 participants across 6 sites). Version 1 includes single-channel (Cz) frequency-following responses to a /da/ syllable (6000 trials per participant, two stimulus polarities), with participant, phenotype and per-recording metadata. The dataset was converted from the authors' processed .mat exports (Whiteford et al., 2025; doi:10.7910/DVN/SKOWNK) with permission of the original author. As with the original dataset, this dataset is licensed under CC BY-NC 4.0."
 - The Zenodo record lists Kevin Sitek (Northwestern University) as data curator. The original data are on Harvard Dataverse, doi:10.7910/DVN/SKOWNK (CC BY-NC 4.0).
