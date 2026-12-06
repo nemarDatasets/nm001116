@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Musicianship EEG Dataset (BIDS version)",
-  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites while they passively listened to the speech syllable /da/ in multi-talker babble. Participants include musicians, non-musicians, and people with varying amounts of formal musical training. The data were used to test whether musical training is associated with early auditory neural sound encoding. This BIDS derivative contains the authors' ear-referenced Cz exports with participant, phenotype, and per-recording metadata.",
-  "methods_description": "Participants listened passively to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level. The sounds were delivered through insert earphones while participants watched a silent video. Each participant heard 6000 presentations in two blocks of 3000, with two stimulus polarities. EEG was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems. The Cz channel was referenced to the ear electrodes and stored as EDF at 16384 Hz.",
+  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites while they passively listened to the speech syllable /da/ in multi-talker babble. Participants included musicians, non-musicians and people with varying amounts of formal musical training. The data were used to test whether musical training is associated with early auditory neural sound encoding, and no such association was found. This BIDS version is a derivative copy of the authors' ear-referenced Cz exports, with participant, phenotype and per-recording metadata.",
+  "methods_description": "EEG was recorded at six sites (BioSemi ActiveTwo at five sites, Brain Products ActiChamp at one). The stimulus was a 170 ms /da/ syllable with a 100 Hz fundamental frequency, presented at 80 dB SPL in multi-talker babble 10 dB below the syllable level through insert earphones. Participants watched a silent video. Each participant received 6000 presentations in two blocks of 3000, with two stimulus polarities. Cz was referenced to the ear electrodes and exported as one channel at 16384 Hz.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -62,20 +62,13 @@
       "term": "musical training"
     },
     {
-      "term": "auditory encoding"
+      "term": "auditory processing"
     },
     {
       "term": "speech in noise"
     },
     {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "multi-site study"
     }
   ],
   "related_identifiers": [
@@ -130,5 +123,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "1cb66309cef82024b7853fefb5ad294bf0ff63aa3976bfc39f95175e63737037"
+  "source_hash": "c8b2e3d0d799cc5ae0e4d7107fe444eaba08649efd248b1b4e204fe3ffe1ec50"
 }
