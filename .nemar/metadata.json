@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Musicianship EEG Dataset (BIDS version)",
-  "description": "A BIDS-formatted EEG dataset of frequency-following responses (FFR) to a /da/ syllable, recorded from 296 participants at six sites in a large multi-site study of musical training and early auditory neural sound encoding. Participants were grouped as musicians, non-musicians, or neither, and each recording is a single Cz channel sampled at 16.384 kHz with linked-ear reference. The deposit also includes participant phenotype data on musical ability and pre-computed FFR metrics.",
-  "methods_description": "FFRs to a /da/ syllable were recorded at six sites (BU, CMU, PU, UMN, UR, UWO) using BioSemi ActiveTwo or Brain Products ActiChamp EEG systems. Stimuli were presented through Etymotic insert earphones at alternating polarities. Processed single-channel Cz data (16.384 kHz, referenced to linked ears) were converted to BIDS with MNE-BIDS and stored as EDF.",
+  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites during passive listening to the speech syllable /da/ in multi-talker babble. The dataset supports a large-scale comparison of musicians and non-musicians and includes participant, phenotype, musical ability and pre-computed FFR metric data. It is a BIDS-formatted derivative of the authors' exported recordings.",
+  "methods_description": "Participants passively listened to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level, delivered through insert earphones while watching a silent video. There were 6000 presentations in two blocks of 3000. EEG was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems. Cz was exported with an ear-electrode reference and stored at 16384 Hz.",
   "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Whiteford, Kelly L.": {
       "orcid": "0000-0002-2627-1509"
@@ -62,23 +62,18 @@
       "term": "musical training"
     },
     {
-      "term": "auditory brainstem"
+      "term": "auditory encoding"
+    },
+    {
+      "term": "speech in noise"
     },
     {
       "term": "Music",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
-    },
-    {
-      "term": "multi-site study"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.22967621",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.1038/s41467-025-62155-5",
       "identifier_type": "DOI",
@@ -108,6 +103,11 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.22967622",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -125,5 +125,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "f580be7a83d2b1560e20e6621ab89f815ddf819daa2d1044053d1aa92c6a6eea"
+  "source_hash": "ef0e105ae53108b80891ac0f811d8898576f072250fdaf2a6679796ba3ddd5dc"
 }
