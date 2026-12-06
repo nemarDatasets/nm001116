@@ -5,7 +5,7 @@
     "GeneratedBy": [
         {
             "Name": "Whiteford et al. 2025 analysis tables (Excel)",
-            "Description": "Values copied from sourcedata/ExcelDataForAnalyses; the code that produced them is not part of this dataset."
+            "Description": "Values copied by the upstream curator from the authors' analysis tables (Harvard Dataverse doi:10.7910/DVN/SKOWNK, folder ExcelDataForAnalyses, not included here); the code that produced them is not part of this dataset."
         }
     ],
     "SourceDatasets": [

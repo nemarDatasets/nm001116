@@ -32,7 +32,7 @@
     },
     "stim_polarity": {
         "LongName": "Stimulus polarity label",
-        "Description": "Copy of trial_type for stimulus events: polarity-1 = da_pol-1, polarity-2 = da_pol-2; n/a for marker events.",
+        "Description": "Polarity label equivalent to trial_type for stimulus events (polarity-1 corresponds to da_pol-1, polarity-2 to da_pol-2); n/a for marker events.",
         "Levels": {
             "polarity-1": "trigger code 1",
             "polarity-2": "trigger code 2"

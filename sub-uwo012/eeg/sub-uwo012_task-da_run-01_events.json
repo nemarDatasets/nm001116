@@ -1,7 +1,7 @@
 {
     "onset": {
         "LongName": "Event onset",
-        "Description": "Trigger time in seconds from the start of the recording, plus the site's fixed trigger-to-sound delay (1.5 ms; value recorded with da_s12_uwo_rawRefCz.mat in the authors' export).",
+        "Description": "Trigger time in seconds from the start of the recording, plus the site's fixed trigger-to-sound delay (stated as 1.5 ms in the authors' export; added here as 25 samples = 1.526 ms, the delay rounded to a whole number of samples at 16384 Hz; value recorded with da_s12_uwo_rawRefCz.mat in the authors' export).",
         "Units": "s"
     },
     "duration": {
@@ -32,7 +32,7 @@
     },
     "stim_polarity": {
         "LongName": "Stimulus polarity label",
-        "Description": "Copy of trial_type for stimulus events: polarity-1 = da_pol-1, polarity-2 = da_pol-2; n/a for marker events.",
+        "Description": "Polarity label equivalent to trial_type for stimulus events (polarity-1 corresponds to da_pol-1, polarity-2 to da_pol-2); n/a for marker events.",
         "Levels": {
             "polarity-1": "trigger code 1",
             "polarity-2": "trigger code 2"
