@@ -1,6 +1,10 @@
-# Source Metadata
+# Source metadata
 
-- Title (repository metadata): Musicianship EEG Dataset (BIDS version)
-- Source URL: https://zenodo.org/doi/10.5281/zenodo.22967622
-- Source DOI: 10.5281/zenodo.22967621
-- License (repository metadata): CC-BY-NC-4.0
+- Title (upstream record): Musicianship EEG Dataset (BIDS version)
+- Upstream record: Zenodo, version 1.0, published 2026-09-25, https://zenodo.org/records/22967622
+- Upstream DOI (this version): 10.5281/zenodo.22967622
+- Original data: Harvard Dataverse, https://doi.org/10.7910/DVN/SKOWNK
+- Paper: https://doi.org/10.1038/s41467-025-62155-5
+- Licence (upstream record): CC-BY-NC-4.0
+
+The upstream archives (`musicianship-eeg-bids_*.zip`) are not stored in this dataset; their contents are the `sub-*` folders, `phenotype/` and `derivatives/whiteford2025-ffr-metrics/` of the dataset root. See the root README for what was changed.

@@ -1,7 +1,7 @@
 {
   "Name": "Musicianship EEG Dataset (BIDS version)",
   "BIDSVersion": "1.7.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-NC-4.0",
   "Authors": [
     "Whiteford, Kelly L.",
@@ -33,16 +33,24 @@
   "HowToAcknowledge": "Please cite this BIDS dataset (Zenodo, doi:10.5281/zenodo.22967622), the original dataset (Harvard Dataverse, doi:10.7910/DVN/SKOWNK) and the paper: Whiteford, K.L., Baltzell, L.S., Chiu, M. et al. Large-scale multi-site study shows no association between musical training and early auditory neural sound encoding. Nat Commun 16, 7152 (2025). https://doi.org/10.1038/s41467-025-62155-5",
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41467-025-62155-5",
-    "https://zenodo.org/doi/10.5281/zenodo.22967622"
+    "https://zenodo.org/records/22967622",
+    "https://doi.org/10.7910/DVN/SKOWNK"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.22967621",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.22967622"
+      "DOI": "10.5281/zenodo.22967622",
+      "URL": "https://zenodo.org/records/22967622",
+      "Version": "1.0"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
-    "All participants provided written informed consent and were given monetary compensation or course credit for their in-person participation. All study protocols were approved by the Institutional Review Board at the corresponding university site prior to any data collection: Boston University (4942E), Carnegie Mellon University (STUDY2018_00000367), Purdue University (1609018209), University of Minnesota (0605S85872 and 1306S37081), University of Rochester (STUDY00004020), and by the Nonmedical Research Ethics Board of the University of Western Ontario (NMREB 112604). The online screening was administered through Qualtrics, with each site completing recruitment and online data collection under the purview of its own Institutional Review Board. (PMC12334757, Ethics statement)"
+    "All participants provided written informed consent and were given monetary compensation or course credit for their in-person participation. All study protocols were approved by the Institutional Review Board at the corresponding university site prior to any data collection: Boston University (4942E), Carnegie Mellon University (STUDY2018_00000367), Purdue University (1609018209), University of Minnesota (0605S85872 and 1306S37081), University of Rochester (STUDY00004020), and by the Nonmedical Research Ethics Board of the University of Western Ontario (NMREB 112604)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Whiteford et al. (2025) rawRefCz MATLAB exports, as converted to BIDS by the Zenodo record 10.5281/zenodo.22967622",
+      "Description": "Single channel (Cz) extracted from the multi-channel recordings and referenced to the ear electrodes by the study authors; the University of Rochester recordings were resampled by the authors to 16384 Hz. No filtering, epoching or averaging is documented. NEMAR changed only sidecar text (see README and CHANGES)."
+    }
   ]
 }

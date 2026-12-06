@@ -18,5 +18,6 @@
     "ManufacturersModelName": "ActiveTwo",
     "InstitutionName": "Carnegie Mellon University",
     "SubjectArtefactDescription": "da_s29_cmu_b1.bdf: Channels 1 and 29 were <25 mV for b1, lowered to 20 mV for subsequent trials",
-    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with RME Fireface UCX through Etymotic ER2 earphones (stimulus presentation sampling rate 44100 Hz)."
+    "TaskDescription": "Passive listening to the speech syllable /da/ (170 ms, 100 Hz fundamental frequency, 80 dB SPL) presented in multi-talker babble 10 dB below the syllable level, over insert earphones, while the participant watched a silent video and was asked to remain still. Frequency-following response (FFR) recorded at Cz. 6000 presentations in two blocks of 3000, inter-stimulus interval about 83 ms (Whiteford et al. 2025, Methods, 'EEG: syllable in noise'). Stimulus delivery at this site: delivered with RME Fireface UCX through Etymotic ER2 earphones (stimulus presentation sampling rate 44100 Hz).",
+    "HardwareFilters": "n/a"
 }

@@ -17,6 +17,7 @@
     "TriggerChannelCount": 0,
     "ManufacturersModelName": "ActiveTwo",
     "InstitutionName": "University of Minnesota",
-    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with TDT S3 (RP2) through Etymotic ER1 earphones (stimulus presentation sampling rate 24414 Hz).",
-    "SubjectArtefactDescription": "da_s55_umn_b2.bdf: No issues, but noticed after the subject finished that there were many spurious triggers in this block. Subject will need to be rerun. | da_s55_v2_umn_b1.bdf, da_s55_v2_umn_b2.bdf: No issues; use v2 data in analysis."
+    "TaskDescription": "Passive listening to the speech syllable /da/ (170 ms, 100 Hz fundamental frequency, 80 dB SPL) presented in multi-talker babble 10 dB below the syllable level, over insert earphones, while the participant watched a silent video and was asked to remain still. Frequency-following response (FFR) recorded at Cz. 6000 presentations in two blocks of 3000, inter-stimulus interval about 83 ms (Whiteford et al. 2025, Methods, 'EEG: syllable in noise'). Stimulus delivery at this site: delivered with TDT S3 (RP2) through Etymotic ER1 earphones (stimulus presentation sampling rate 24414 Hz).",
+    "SubjectArtefactDescription": "da_s55_umn_b2.bdf: No issues, but noticed after the subject finished that there were many spurious triggers in this block. Subject will need to be rerun. | da_s55_v2_umn_b1.bdf, da_s55_v2_umn_b2.bdf: No issues; use v2 data in analysis.",
+    "HardwareFilters": "n/a"
 }

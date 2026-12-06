@@ -1,40 +1,41 @@
 {
-  "onset": {
-    "Description": "Event onset in seconds from the start of the recording, corrected for the recording's documented FixedDelay_ms trigger-to-acoustic-onset delay (1.5 ms, applied per da_s39_uwo_rawRefCz.mat).",
-    "LongName": "Event onset",
-    "Units": "s"
-  },
-  "duration": {
-    "Description": "Event duration in seconds. 0 = point event; true stimulus duration was not recorded in the source .mat.",
-    "LongName": "Event duration",
-    "Units": "s"
-  },
-  "trial_type": {
-    "Description": "Event category: stimulus polarity for stimulus events, or 'marker' for non-stimulus events.",
-    "Levels": {
-      "da_pol-1": "Auditory da (FFR) stimulus presentation, polarity 1 (trigger code 1).",
-      "da_pol-2": "Auditory da (FFR) stimulus presentation, polarity 2 (trigger code 2).",
-      "marker": "Non-stimulus marker (recording/block boundary), trigger code(s) not listed in the source .mat's TriggerNums."
+    "onset": {
+        "LongName": "Event onset",
+        "Description": "Trigger time in seconds from the start of the recording, plus the site's fixed trigger-to-sound delay (1.5 ms; value recorded with da_s39_uwo_rawRefCz.mat in the authors' export).",
+        "Units": "s"
     },
-    "LongName": "Event category"
-  },
-  "value": {
-    "Description": "Raw hardware trigger code from da_s39_uwo_rawRefCz.mat (data.Triggers).",
-    "LongName": "Event marker value",
-    "Levels": {
-      "1": "da_pol-1",
-      "2": "da_pol-2"
+    "duration": {
+        "LongName": "Event duration",
+        "Description": "Event duration in seconds. 0 = point event; the stimulus duration was not stored in the authors' .mat export (the paper gives the nominal /da/ duration as 170 ms).",
+        "Units": "s"
+    },
+    "trial_type": {
+        "LongName": "Event category",
+        "Description": "Stimulus polarity code of a /da/ presentation, or 'marker' for any other trigger code.",
+        "Levels": {
+            "da_pol-1": "/da/ presentation carrying the lower of the two stimulus trigger codes of this recording (code 1); whether this is rarefaction or condensation polarity is not confirmed upstream.",
+            "da_pol-2": "/da/ presentation carrying the higher of the two stimulus trigger codes of this recording (code 2); whether this is rarefaction or condensation polarity is not confirmed upstream.",
+            "marker": "Any other trigger code present in the recording; its meaning is not documented upstream."
+        }
+    },
+    "value": {
+        "LongName": "Trigger code",
+        "Description": "Trigger code as recorded in the authors' export (da_s39_uwo_rawRefCz.mat, data.Triggers); trigger codes differ by site.",
+        "Levels": {
+            "1": "da_pol-1",
+            "2": "da_pol-2"
+        }
+    },
+    "sample": {
+        "LongName": "Trigger sample",
+        "Description": "Trigger position in samples from the start of the recording (data.Latency in the authors' export), without the fixed trigger-to-sound delay."
+    },
+    "stim_polarity": {
+        "LongName": "Stimulus polarity label",
+        "Description": "Copy of trial_type for stimulus events: polarity-1 = da_pol-1, polarity-2 = da_pol-2; n/a for marker events.",
+        "Levels": {
+            "polarity-1": "trigger code 1",
+            "polarity-2": "trigger code 2"
+        }
     }
-  },
-  "sample": {
-    "Description": "Raw (uncorrected) trigger onset in samples from the start of the recording (data.Latency).",
-    "LongName": "Event sample"
-  },
-  "stim_polarity": {
-    "Description": "Placeholder label for the stimulus trigger codes, assumed to mark alternating stimulus polarities. n/a for marker events.",
-    "Levels": {
-      "polarity-1": "trigger code 1",
-      "polarity-2": "trigger code 2"
-    }
-  }
 }

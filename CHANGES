@@ -1,3 +1,13 @@
+1.0.2 2026-12-06
+  - DatasetType is now derivative with GeneratedBy, because the signals are the authors' ear-referenced single-channel exports (University of Rochester resampled) rather than amplifier files.
+  - Curated against the upstream record (Zenodo 10.5281/zenodo.22967622, version 1.0) and its paper (doi:10.1038/s41467-025-62155-5); the EDF files and events.tsv are byte-identical to the upstream archives, participants files are unchanged, scans.tsv lost a byte-order mark in 148 files.
+  - dataset_description.json: SourceDatasets now cites the version DOI 10.5281/zenodo.22967622 with its record URL and version 1.0 (it cited 10.5281/zenodo.22967621, the DOI that covers all versions of the record, while its URL and the README named 10.5281/zenodo.22967622); EthicsApprovals is the exact quote from the paper without the added source tag; ReferencesAndLinks lists the paper, the Zenodo record and the original Dataverse DOI.
+  - channels.tsv: units are uV for all 296 recordings (149 said V, which contradicted the EDF headers); low_cutoff and high_cutoff are n/a (0.0 and 8192.0 were placeholders from the EDF header, not filters); the University of Rochester reference column no longer says presumed.
+  - *_eeg.json: TaskDescription from the paper (stimulus, level, babble, blocks), HardwareFilters n/a, University of Rochester EEGReference no longer presumes how the two auricular channels were combined, Purdue SubjectArtefactDescription n/a.
+  - *_events.json rewritten from the recorded codes: only the documented meaning of the two stimulus codes, other trigger codes stated as not documented upstream (the earlier text called them recording/block boundaries and gave some stimulus codes as not documented).
+  - Removed code/events_code_table.json (code meanings not given by the upstream record).
+  - README rewritten in full: upstream title, version and DOI, counts against the paper, label meanings, preprocessing, events, what was left out, ethics quote and source, licence. sourcedata/README now cites the version DOI.
+
 1.0.1 2026-12-05
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (59 of 873 entries are "not documented upstream") (enrich_events).
 

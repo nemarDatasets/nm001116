@@ -1,2 +1,2 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description	reference
-A32	EEG	V	0.0	8192.0	ElectroEncephaloGram	16384.0	good	n/a	average(left ear,right ear)
+A32	EEG	uV	n/a	n/a	Single EEG channel (Cz), ear-referenced	16384.0	good	n/a	average(left ear,right ear)

@@ -6,7 +6,7 @@
     "SoftwareFilters": "n/a",
     "RecordingDuration": 1562.9999389648438,
     "RecordingType": "continuous",
-    "EEGReference": "Cz referenced to the left and right auricular electrodes (recorded as two channels at 25 kHz); the supplied single-channel Cz signal at 16.384 kHz is presumably their average, i.e. a linked-ears reference (the authors' combining/resampling is not documented)",
+    "EEGReference": "Left and right auricular electrodes (the paper: 'earlobe references'); the recording was made as two channels (Cz-left auricular, Cz-right auricular) at 25 kHz and how they were combined into the supplied single channel is not documented upstream",
     "EEGGround": "forehead",
     "EEGPlacementScheme": "based on the extended 10/20 system",
     "EEGChannelCount": 1,
@@ -17,6 +17,7 @@
     "TriggerChannelCount": 0,
     "ManufacturersModelName": "ActiChamp with EP-Preamps",
     "InstitutionName": "University of Rochester",
-    "TaskDescription": "Frequency-following response to a /da/ syllable. Stimuli delivered with RME Babyface Pro through Etymotic ER2 earphones (stimulus presentation sampling rate 48000 Hz).",
-    "SubjectArtefactDescription": "n/a"
+    "TaskDescription": "Passive listening to the speech syllable /da/ (170 ms, 100 Hz fundamental frequency, 80 dB SPL) presented in multi-talker babble 10 dB below the syllable level, over insert earphones, while the participant watched a silent video and was asked to remain still. Frequency-following response (FFR) recorded at Cz. 6000 presentations in two blocks of 3000, inter-stimulus interval about 83 ms (Whiteford et al. 2025, Methods, 'EEG: syllable in noise'). Stimulus delivery at this site: delivered with RME Babyface Pro through Etymotic ER2 earphones (stimulus presentation sampling rate 48000 Hz).",
+    "SubjectArtefactDescription": "n/a",
+    "HardwareFilters": "n/a"
 }
