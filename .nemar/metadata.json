@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Musicianship EEG Dataset (BIDS version)",
-  "description": "Single-channel (Cz) frequency-following response EEG recorded from 296 adults at six university sites during passive listening to the speech syllable /da/ in multi-talker babble. Participants include musicians, non-musicians, and individuals with varying amounts of formal musical training. The dataset supports a multi-site study that found no association between musical training and early auditory neural sound encoding, and includes phenotype data on musical ability and pre-computed FFR metrics.",
-  "methods_description": "Participants passively listened to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level, presented through insert earphones while watching a silent video. Each participant received 6000 presentations in two blocks of 3000, with an inter-stimulus interval of about 83 ms. EEG was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems. The Cz channel, referenced to the ear electrodes, was exported at 16384 Hz.",
+  "description": "Single-channel (Cz) frequency-following response EEG from 296 adults recorded at six university sites during passive listening to the speech syllable /da/ in multi-talker babble. Participants include musicians, non-musicians, and people with varying amounts of formal musical training. The data accompany a study that found no association between musical training and early auditory neural sound encoding. This is a BIDS-formatted derivative copy of the original Harvard Dataverse deposit, with participant, phenotype and pre-computed FFR metric files.",
+  "methods_description": "Participants passively listened to a 170 ms /da/ syllable (100 Hz fundamental frequency, 80 dB SPL) in multi-talker babble 10 dB below the syllable level, delivered through insert earphones while they watched a silent video. Each participant received 6000 presentations in two blocks of 3000, at both stimulus polarities. Cz was recorded at six sites with BioSemi ActiveTwo or Brain Products ActiChamp systems, referenced to the ear electrodes, and exported as 16384 Hz EDF files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -62,7 +62,7 @@
       "term": "musical training"
     },
     {
-      "term": "auditory processing"
+      "term": "auditory encoding"
     },
     {
       "term": "speech in noise"
@@ -129,5 +129,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "62b2d107bd865089987bf75f37376ca5fcddd9634c5b07d512d2156d39a93a4b"
+  "source_hash": "fb421e0f6ff3d79e8aad62199f4c3d27c08876096417590eba747d4e645e9b86"
 }
