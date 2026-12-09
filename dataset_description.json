@@ -52,5 +52,6 @@
       "Name": "Whiteford et al. (2025) rawRefCz MATLAB exports, as converted to BIDS by the Zenodo record 10.5281/zenodo.22967622",
       "Description": "Single channel (Cz) extracted from the multi-channel recordings and referenced to the ear electrodes by the study authors; the University of Rochester recordings were resampled by the authors to 16384 Hz. No filtering, epoching or averaging is documented. NEMAR changed only sidecar text (see README and CHANGES)."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001116"
 }
